@@ -1,95 +1,159 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Lord Nerd Technologies</title>
+    <title>Abass Auto Mechanic | Professional Auto Repairs</title>
+
+    <meta name="description" content="Demonstration website for Abass Auto Mechanic. Explore automotive repair services and make enquiries.">
 
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<!-- HEADER -->
+<!-- DEMO NOTICE -->
 
-<header>
-    <div class="brand-logo">
-        <div class="logo-icon">N</div>
-
-        <div class="brand-name">
-            <h1>LORD NERD</h1>
-            <span>TECHNOLOGIES</span>
-        </div>
-    </div>
-
-    <p>Building Tomorrow Through Technology.</p>
-</header>
+<div class="demo-notice">
+    INDEPENDENT WEBSITE DEMONSTRATION BY LORD NERD TECHNOLOGIES
+</div>
 
 
 <!-- NAVIGATION -->
 
-<nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#portfolio">Portfolio</a>
-    <a href="#testimonials">Testimonials</a>
-    <a href="#contact">Contact</a>
-</nav>
+<header>
+
+    <a href="#home" class="logo">
+        ABASS<span>AUTO.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+        ☰
+    </button>
+
+    <nav id="navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Our Work</a>
+        <a href="#contact" class="nav-button">Contact Us</a>
+    </nav>
+
+</header>
 
 
-<!-- HOME -->
+<!-- HERO SECTION -->
 
-<section id="home" class="hero">
+<section class="hero" id="home">
 
-    <p class="hero-tag">WELCOME TO LORD NERD TECHNOLOGIES</p>
+    <div class="hero-overlay"></div>
 
-    <h2>
-        We Build <span>Digital Experiences</span>
-        That Move Businesses Forward.
-    </h2>
+    <div class="hero-content reveal">
 
-    <p class="hero-description">
-        We help businesses and individuals grow through
-        modern websites, creative digital solutions and
-        innovative technology.
-    </p>
+        <p class="eyebrow">
+            AUTOMOTIVE CARE & REPAIR
+        </p>
 
-    <div class="hero-buttons">
-        <a href="#contact" class="btn-primary">Work With Us</a>
-        <a href="#services" class="btn-secondary">Explore Services</a>
+        <h1>
+            YOUR CAR DESERVES
+            <span>EXPERT CARE.</span>
+        </h1>
+
+        <p class="hero-description">
+            Professional automotive repair and maintenance
+            solutions designed to help keep your vehicle
+            performing at its best.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#contact" class="btn-primary">
+                Request an Enquiry →
+            </a>
+
+            <a href="#services" class="btn-outline">
+                Explore Services
+            </a>
+
+        </div>
+
+        <div class="hero-bottom">
+            <span>PRECISION</span>
+            <span>PERFORMANCE</span>
+            <span>RELIABILITY</span>
+        </div>
+
     </div>
+
+    <div class="hero-number">01</div>
 
 </section>
 
 
-<!-- ABOUT -->
+<!-- ABOUT SECTION -->
 
-<section id="about">
+<section class="about section-padding" id="about">
 
-    <p class="section-label">WHO WE ARE</p>
+    <div class="section-heading reveal">
 
-    <h2>Technology With a <span>Purpose.</span></h2>
+        <p class="eyebrow">ABOUT THE BUSINESS</p>
 
-    <p>
-        Lord Nerd Technologies is a growing digital technology
-        brand focused on helping businesses establish a stronger
-        presence online.
-    </p>
+        <h2>
+            AUTOMOTIVE CARE
+            <span>WITH PURPOSE.</span>
+        </h2>
 
-    <div class="about-values">
+        <p>
+            A professional online presence for an automotive
+            repair business.
+        </p>
 
-        <div class="value-card">
-            <h3>Our Mission</h3>
-            <p>To make digital technology accessible and useful.</p>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="about-visual reveal">
+
+            <div class="about-icon">⚙</div>
+
+            <p>AUTOMOTIVE</p>
+
+            <h3>BUILT FOR PERFORMANCE.</h3>
+
         </div>
 
-        <div class="value-card">
-            <h3>Our Vision</h3>
-            <p>To build innovative solutions for a connected world.</p>
+        <div class="about-text reveal">
+
+            <p class="eyebrow">THE RIGHT APPROACH</p>
+
+            <h3>
+                Keeping Your Vehicle
+                Ready For The Road.
+            </h3>
+
+            <p>
+                Vehicle maintenance and repairs are important
+                for safety, reliability and performance.
+            </p>
+
+            <p>
+                This demonstration presents how Abass Auto
+                Mechanic could showcase its services,
+                communicate with customers and receive
+                service enquiries online.
+            </p>
+
+            <a href="#contact" class="text-link">
+                Make an Enquiry →
+            </a>
+
         </div>
 
     </div>
@@ -99,280 +163,85 @@
 
 <!-- SERVICES -->
 
-<section id="services">
+<section class="services section-padding" id="services">
 
-    <h2>Our Services</h2>
+    <div class="section-heading reveal">
 
-    <p class="section-intro">
-        Innovative digital solutions designed to help businesses grow.
-    </p>
+        <p class="eyebrow">WHAT WE CAN SHOWCASE</p>
 
-    <div class="service-container">
+        <h2>
+            AUTOMOTIVE
+            <span>SERVICES.</span>
+        </h2>
 
-        <div class="service-card">
-            <h3>Web Development</h3>
-            <p>Modern, responsive websites for businesses.</p>
-        </div>
-
-        <div class="service-card">
-            <h3>Artificial Intelligence</h3>
-            <p>AI-powered solutions to improve productivity.</p>
-        </div>
-
-        <div class="service-card">
-            <h3>Digital Marketing</h3>
-            <p>Solutions to strengthen online presence.</p>
-        </div>
-
-        <div class="service-card">
-            <h3>Graphic Design</h3>
-            <p>Professional visual identities for brands.</p>
-        </div>
-
+        <p>
+            A selection of common automotive service categories.
+            Actual services should be confirmed with the business.
+        </p>
     </div>
 
-</section>
+    <div class="services-grid">
 
+        <div class="service-card reveal">
 
-<!-- PRICING -->
+            <div class="service-icon">⚙</div>
 
-<section id="pricing">
+            <span class="service-number">01</span>
 
-    <p class="section-label">OUR PRICING</p>
-
-    <h2>Choose Your <span>Package.</span></h2>
-
-    <p class="section-intro">
-        Affordable website solutions for businesses and individuals.
-    </p>
-
-    <div class="pricing-container">
-
-        <!-- BASIC -->
-
-        <div class="pricing-card">
-
-            <h3>Basic</h3>
-
-            <h2>₦25,000</h2>
-
-            <p>Perfect for small businesses.</p>
-
-            <ul>
-                <li>One-page website</li>
-                <li>Mobile-friendly design</li>
-                <li>Contact information</li>
-                <li>Basic styling</li>
-            </ul>
-
-            <a href="https://wa.me/2349077867461?text=Hello%20Lord%20Nerd%20Technologies,%20I%20am%20interested%20in%20the%20Basic%20package."
-               class="contact-button"
-               target="_blank">
-                Get Started
-            </a>
-
-        </div>
-
-
-        <!-- PROFESSIONAL -->
-
-        <div class="pricing-card featured">
-
-            <span class="popular">POPULAR</span>
-
-            <h3>Professional</h3>
-
-            <h2>₦50,000</h2>
-
-            <p>For growing businesses.</p>
-
-            <ul>
-                <li>Up to five pages</li>
-                <li>Responsive design</li>
-                <li>WhatsApp integration</li>
-                <li>Professional styling</li>
-                <li>Contact section</li>
-            </ul>
-
-            <a href="https://wa.me/2349077867461?text=Hello%20Lord%20Nerd%20Technologies,%20I%20am%20interested%20in%20the%20Professional%20package."
-               class="contact-button"
-               target="_blank">
-                Get Started
-            </a>
-
-        </div>
-
-
-        <!-- PREMIUM -->
-
-        <div class="pricing-card">
-
-            <h3>Premium</h3>
-
-            <h2>₦100,000</h2>
-
-            <p>For businesses needing more.</p>
-
-            <ul>
-                <li>Advanced website design</li>
-                <li>Up to ten pages</li>
-                <li>Advanced animations</li>
-                <li>WhatsApp integration</li>
-                <li>Portfolio section</li>
-                <li>Priority support</li>
-            </ul>
-
-            <a href="https://wa.me/2349077867461?text=Hello%20Lord%20Nerd%20Technologies,%20I%20am%20interested%20in%20the%20Premium%20package."
-               class="contact-button"
-               target="_blank">
-                Get Started
-            </a>
-
-        </div>
-
-    </div>
-
-    <p class="pricing-note">
-        Prices are introductory estimates. Final costs depend on project
-        requirements. Domain, hosting and third-party services may cost extra.
-    </p>
-
-</section>
-
-
-<!-- PREMIUM PORTFOLIO -->
-
-<section id="portfolio">
-
-    <p class="section-label">OUR SELECTED WORK</p>
-
-    <h2>Ideas Transformed Into <span>Digital Experiences.</span></h2>
-
-    <p class="section-intro">
-        Explore our demonstration projects and discover
-        what Lord Nerd Technologies can create for your business.
-    </p>
-
-    <div class="portfolio-container">
-
-        <!-- PROJECT 1 -->
-
-        <div class="portfolio-card">
-
-            <div class="project-preview business-preview">
-                <div class="preview-browser">
-                    <div class="browser-dots">● ● ●</div>
-                    <div class="business-mockup">
-                        <h3>ELITE BUSINESS</h3>
-                        <p>BUILD YOUR FUTURE</p>
-                        <div class="mockup-button">DISCOVER MORE</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-number">01 / BUSINESS</div>
-
-            <h3>Luxury Business Website</h3>
+            <h3>Engine Repairs</h3>
 
             <p>
-                A sophisticated business website concept
-                designed to build trust, attract customers
-                and establish a powerful online presence.
+                Engine inspection, troubleshooting and
+                repair enquiries.
             </p>
-
-            <div class="project-tags">
-                <span>Modern Design</span>
-                <span>Responsive</span>
-                <span>Business</span>
-            </div>
-
-            <span class="project-status">DEMONSTRATION PROJECT</span>
-
-            <a href="#contact" class="project-link">
-                Request Similar Website →
-            </a>
 
         </div>
 
 
-        <!-- PROJECT 2 -->
+        <div class="service-card reveal">
 
-        <div class="portfolio-card">
+            <div class="service-icon">◉</div>
 
-            <div class="project-preview ecommerce-preview">
-                <div class="shop-mockup">
-                    <p class="shop-label">THE FUTURE OF SHOPPING</p>
-                    <h3>SMART<span>STORE.</span></h3>
-                    <div class="shop-product">
-                        <div class="product-circle">S</div>
-                        <div>
-                            <strong>Premium Collection</strong>
-                            <p>Discover Something New</p>
-                        </div>
-                    </div>
-                    <div class="shop-button">SHOP NOW</div>
-                </div>
-            </div>
+            <span class="service-number">02</span>
 
-            <div class="project-number">02 / E-COMMERCE</div>
-
-            <h3>Modern Online Store</h3>
+            <h3>Brake Systems</h3>
 
             <p>
-                A stylish online shopping concept designed
-                to showcase products and provide customers
-                with a modern shopping experience.
+                Brake inspection, maintenance and
+                repair enquiries.
             </p>
-
-            <div class="project-tags">
-                <span>Online Store</span>
-                <span>Product Display</span>
-                <span>E-commerce</span>
-            </div>
-
-            <span class="project-status">DEMONSTRATION PROJECT</span>
-
-            <a href="#contact" class="project-link">
-                Request Similar Website →
-            </a>
 
         </div>
 
 
-        <!-- PROJECT 3 -->
+        <div class="service-card reveal">
 
-        <div class="portfolio-card">
+            <div class="service-icon">⌁</div>
 
-            <div class="project-preview portfolio-preview">
-                <div class="personal-mockup">
-                    <p class="personal-label">CREATIVE PORTFOLIO</p>
-                    <h3>YOUR NAME<span>.</span></h3>
-                    <p>Designer. Creator. Entrepreneur.</p>
-                    <div class="personal-button">VIEW MY WORK</div>
-                </div>
-            </div>
+            <span class="service-number">03</span>
 
-            <div class="project-number">03 / PERSONAL BRAND</div>
-
-            <h3>Personal Portfolio Website</h3>
+            <h3>Vehicle Diagnostics</h3>
 
             <p>
-                A professional personal website concept
-                for freelancers, content creators and
-                entrepreneurs who want to stand out online.
+                Vehicle fault detection and
+                diagnostic service enquiries.
             </p>
 
-            <div class="project-tags">
-                <span>Personal Branding</span>
-                <span>Creative</span>
-                <span>Professional</span>
-            </div>
+        </div>
 
-            <span class="project-status">DEMONSTRATION PROJECT</span>
 
-            <a href="#contact" class="project-link">
-                Request Similar Website →
-            </a>
+        <div class="service-card reveal">
+
+            <div class="service-icon">◈</div>
+
+            <span class="service-number">04</span>
+
+            <h3>General Maintenance</h3>
+
+            <p>
+                Routine vehicle maintenance
+                and servicing enquiries.
+            </p>
 
         </div>
 
@@ -381,79 +250,169 @@
 </section>
 
 
-<!-- TESTIMONIALS -->
+<!-- WHY CHOOSE US -->
 
-<section id="testimonials">
+<section class="why section-padding">
 
-    <p class="section-label">CLIENT FEEDBACK</p>
+    <div class="section-heading reveal">
 
-    <h2>What People <span>Say About Us.</span></h2>
+        <p class="eyebrow">THE CUSTOMER EXPERIENCE</p>
 
-    <p class="section-intro">
-        Our commitment is to quality, creativity and great experiences.
-    </p>
+        <h2>
+            A BETTER WAY TO
+            <span>CONNECT.</span>
+        </h2>
 
-    <div class="testimonial-container">
+    </div>
 
-        <div class="testimonial-card">
-            <div class="quote-mark">"</div>
+    <div class="why-grid">
+
+        <div class="why-card reveal">
+            <span>01</span>
+            <h3>Easy Enquiries</h3>
             <p>
-                A professional digital experience makes
-                a business stand out online.
+                Customers can easily send enquiries
+                through WhatsApp.
             </p>
-            <h3>Sample Feedback</h3>
-            <span>Demonstration</span>
         </div>
 
-        <div class="testimonial-card">
-            <div class="quote-mark">"</div>
+        <div class="why-card reveal">
+            <span>02</span>
+            <h3>Clear Information</h3>
             <p>
-                Creative design and modern technology
-                can transform how people see a brand.
+                Services and business information
+                can be presented clearly.
             </p>
-            <h3>Sample Feedback</h3>
-            <span>Demonstration</span>
         </div>
 
-        <div class="testimonial-card">
-            <div class="quote-mark">"</div>
+        <div class="why-card reveal">
+            <span>03</span>
+            <h3>Mobile Friendly</h3>
             <p>
-                A good website helps businesses
-                communicate their value to customers.
+                Customers can explore the website
+                using their smartphones.
             </p>
-            <h3>Sample Feedback</h3>
-            <span>Demonstration</span>
         </div>
 
     </div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section class="gallery section-padding" id="gallery">
+
+    <div class="section-heading reveal">
+
+        <p class="eyebrow">PROJECT SHOWCASE</p>
+
+        <h2>
+            THE AUTOMOTIVE
+            <span>EXPERIENCE.</span>
+        </h2>
+
+        <p>
+            Visual placeholders demonstrating how an
+            automotive business portfolio could appear.
+        </p>
+
+    </div>
+
+  <div class="gallery-grid"><div class="gallery-item gallery-one reveal">
+    <img src="images/engine.jpg" alt="Automotive engine repair">
+    <div class="gallery-caption">
+        <span>01 / ENGINE CARE</span>
+        <h3>ENGINE PERFORMANCE</h3>
+    </div>
+</div>
+
+<div class="gallery-item gallery-two reveal">
+    <img src="images/workshop.jpg" alt="Professional automotive workshop">
+    <div class="gallery-caption">
+        <span>02 / VEHICLE CARE</span>
+        <h3>PRECISION MAINTENANCE</h3>
+    </div>
+</div>
+
+<div class="gallery-item gallery-three reveal">
+    <img src="images/diagnostics.jpg" alt="Automotive diagnostic inspection">
+    <div class="gallery-caption">
+        <span>03 / DIAGNOSTICS</span>
+        <h3>ADVANCED DIAGNOSTICS</h3>
+    </div>
+</div>
+
+</div><p class="gallery-note">
+    Illustrative stock photographs, not photographs of
+    completed work by the business.
+</p>
 
 </section>
 
 
 <!-- CONTACT -->
 
-<section id="contact">
+<section class="contact section-padding" id="contact">
 
-    <p class="section-label">GET IN TOUCH</p>
+    <div class="contact-container reveal">
 
-    <h2>Let's Build Something <span>Great.</span></h2>
+        <p class="eyebrow">GET IN TOUCH</p>
 
-    <p>
-        Have a business idea or need a professional website?
-        Let's discuss how we can bring your vision to life.
-    </p>
+        <h2>
+            LET'S GET YOUR
+            <span>ENQUIRY STARTED.</span>
+        </h2>
 
-    <div class="contact-box">
+        <p>
+            Have a vehicle repair or maintenance enquiry?
+            Send a message to start a conversation.
+        </p>
 
-        <h3>Start a Project With Us</h3>
+        <form id="contactForm">
 
-        <p>Let's explore the possibilities together.</p>
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Your full name"
+                required
+            >
 
-        <a href="https://wa.me/2349077867461?text=Hello%20Lord%20Nerd%20Technologies,%20I%20am%20interested%20in%20your%20services."
-           class="contact-button"
-           target="_blank">
-            Contact Us on WhatsApp
-        </a>
+            <input
+                type="tel"
+                id="customerPhone"
+                placeholder="Your phone number"
+                required
+            >
+
+            <select id="serviceType" required>
+
+                <option value="">Select a service</option>
+
+                <option>Engine Repairs</option>
+                <option>Brake Systems</option>
+                <option>Vehicle Diagnostics</option>
+                <option>General Maintenance</option>
+                <option>Other Enquiry</option>
+
+            </select>
+
+            <textarea
+                id="customerMessage"
+                placeholder="Describe your vehicle issue..."
+                rows="5"
+                required
+            ></textarea>
+
+            <button type="submit" class="btn-primary submit-button">
+                SEND WHATSAPP ENQUIRY →
+            </button>
+
+        </form>
+
+        <p class="form-note">
+            Submitting this form opens WhatsApp with your enquiry.
+        </p>
 
     </div>
 
@@ -462,47 +421,50 @@
 
 <!-- FOOTER -->
 
-<footer class="site-footer">
+<footer>
 
-    <div class="brand-logo footer-brand">
+    <a href="#home" class="footer-logo">
+        ABASS<span>AUTO.</span>
+    </a>
 
-        <div class="logo-icon">N</div>
-
-        <div class="brand-name">
-            <h1>LORD NERD</h1>
-            <span>TECHNOLOGIES</span>
-        </div>
-
-    </div>
-
-    <p>Building Tomorrow Through Technology.</p>
+    <p>
+        Automotive Care & Repair.
+    </p>
 
     <div class="footer-links">
-
         <a href="#home">Home</a>
-        <a href="#about">About</a>
         <a href="#services">Services</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#testimonials">Testimonials</a>
+        <a href="#gallery">Our Work</a>
         <a href="#contact">Contact</a>
-
     </div>
 
-    <p>© 2026 Lord Nerd Technologies. All rights reserved.</p>
+    <p class="copyright">
+        © <span id="year"></span> Abass Auto Mechanic.
+        Demonstration website.
+    </p>
+
+    <p class="credit">
+        Website concept by
+        <strong>LORD NERD TECHNOLOGIES</strong>
+    </p>
 
 </footer>
 
 
-<!-- BACK TO TOP -->
+<!-- FLOATING WHATSAPP -->
 
-<button id="backToTop" aria-label="Back to top">↑</button>
+<a
+    href="https://wa.me/2348057537910"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener"
+    aria-label="Contact through WhatsApp"
+>
+    WA
+</a>
 
 
 <script src="script.js"></script>
 
 </body>
 </html>
-
-
-
